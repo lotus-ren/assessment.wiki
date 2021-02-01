@@ -6,4 +6,4 @@
 chromeでしか動作しません。
 
 ##診断結果
-[こちら](Results)https://lotus-ren.github.io/assessment/assessment.html
+[こちら](Results)
